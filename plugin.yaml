@@ -1,0 +1,10 @@
+name: snowfall
+version: 1.0.0
+description: "Falling snow over the Hermes Desktop window, a drift of snow along the top of the chat box, a snowman standing in it and a Christmas tree with twinkling lights and a gold star. Desktop-only decoration: no agent tools, no hooks, no network use."
+manifest_version: 2
+license: MIT
+homepage: https://github.com/MyAiFreedomSystems/hermeschristmastheme
+requires_hermes: ">=1.0.0"
+tags: [desktop, decoration, winter, holiday]
+provides_tools: []
+provides_hooks: []
